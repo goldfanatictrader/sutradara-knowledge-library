@@ -13,3 +13,7 @@ Produces JSON and SQLite/FTS5 locally. The script validates each source Git blob
 ## Coverage gaps
 
 Cine lenses (ARRI/Zeiss, Cooke, Panavision, Angénieux, Leica/Leitz, Atlas, Hawk, Kowa and others), detailed optical prescriptions, T-stops, breathing measurements, focus falloff, flare/bokeh character and authentic model-specific photographs remain incomplete or unavailable. Do not infer these properties from a Lensfun profile. Visual diagrams and photographic reference sources are documented separately.
+
+## Visual companion
+
+[18 optical concept diagrams](GALLERY.md) · [Machine-readable concepts](optical_characteristics.json) · [Photographic source index](authentic_sources.json). Diagrams are original explanatory SVGs, not authentic lens output. No photographic assets have been vendored yet.

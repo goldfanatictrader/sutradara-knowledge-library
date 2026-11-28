@@ -1,0 +1,326 @@
+[
+  {
+    "id": "optics.rectilinear",
+    "name": "Rectilinear projection",
+    "definition": "Straight scene lines map to straight image lines in the ideal projection. Wide-angle edge stretching can remain.",
+    "constraints": [
+      "Do not equate rectilinear projection with no perspective distortion."
+    ],
+    "reference_assets": [
+      {
+        "path": "assets/diagrams/rectilinear.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "conceptual_optical_characteristic",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial concept; no lens-specific measurement"
+  },
+  {
+    "id": "optics.barrel",
+    "name": "Barrel distortion",
+    "definition": "Straight lines bow outward from image center.",
+    "constraints": [
+      "Use measured profile coefficients when predicting a particular lens."
+    ],
+    "reference_assets": [
+      {
+        "path": "assets/diagrams/barrel.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "conceptual_optical_characteristic",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial concept; no lens-specific measurement"
+  },
+  {
+    "id": "optics.pincushion",
+    "name": "Pincushion distortion",
+    "definition": "Straight lines bow toward the image center.",
+    "constraints": [
+      "Distinguish geometric distortion from perspective convergence."
+    ],
+    "reference_assets": [
+      {
+        "path": "assets/diagrams/pincushion.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "conceptual_optical_characteristic",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial concept; no lens-specific measurement"
+  },
+  {
+    "id": "optics.mustache",
+    "name": "Mustache distortion",
+    "definition": "Radial distortion changes sign across field, creating wavy straight lines.",
+    "constraints": [
+      "Requires a multi-term model; do not infer from focal length."
+    ],
+    "reference_assets": [
+      {
+        "path": "assets/diagrams/mustache.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "conceptual_optical_characteristic",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial concept; no lens-specific measurement"
+  },
+  {
+    "id": "optics.fisheye",
+    "name": "Fisheye projection",
+    "definition": "Wide-angle non-rectilinear mapping intentionally curves off-axis lines.",
+    "constraints": [
+      "Projection model varies; not the same as barrel distortion correction."
+    ],
+    "reference_assets": [
+      {
+        "path": "assets/diagrams/fisheye.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "conceptual_optical_characteristic",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial concept; no lens-specific measurement"
+  },
+  {
+    "id": "optics.vignetting",
+    "name": "Vignetting",
+    "definition": "Brightness falls toward corners relative to center.",
+    "constraints": [
+      "Dependence on aperture, focal length, focus and sensor coverage."
+    ],
+    "reference_assets": [
+      {
+        "path": "assets/diagrams/vignetting.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "conceptual_optical_characteristic",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial concept; no lens-specific measurement"
+  },
+  {
+    "id": "optics.lateral-ca",
+    "name": "Lateral chromatic aberration",
+    "definition": "Color-dependent image magnification creates off-axis color fringes.",
+    "constraints": [
+      "Distinguish from longitudinal color errors and digital artifacts."
+    ],
+    "reference_assets": [
+      {
+        "path": "assets/diagrams/lateral-ca.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "conceptual_optical_characteristic",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial concept; no lens-specific measurement"
+  },
+  {
+    "id": "optics.longitudinal-ca",
+    "name": "Longitudinal chromatic aberration",
+    "definition": "Different wavelengths focus at different axial distances.",
+    "constraints": [
+      "Observe opposite-side focus fringes, not just edge color."
+    ],
+    "reference_assets": [
+      {
+        "path": "assets/diagrams/longitudinal-ca.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "conceptual_optical_characteristic",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial concept; no lens-specific measurement"
+  },
+  {
+    "id": "optics.round-bokeh",
+    "name": "Round bokeh discs",
+    "definition": "Defocused point sources form approximately circular blur discs.",
+    "constraints": [
+      "Aperture geometry, aberrations and field position can alter shape."
+    ],
+    "reference_assets": [
+      {
+        "path": "assets/diagrams/round-bokeh.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "conceptual_optical_characteristic",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial concept; no lens-specific measurement"
+  },
+  {
+    "id": "optics.oval-bokeh",
+    "name": "Oval bokeh discs",
+    "definition": "Defocused points become elongated ellipses, sometimes associated with anamorphic systems.",
+    "constraints": [
+      "Orientation and ratio depend on optical design; not universal."
+    ],
+    "reference_assets": [
+      {
+        "path": "assets/diagrams/oval-bokeh.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "conceptual_optical_characteristic",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial concept; no lens-specific measurement"
+  },
+  {
+    "id": "optics.polygon-bokeh",
+    "name": "Polygonal bokeh discs",
+    "definition": "Stopped-down aperture geometry can create polygonal blur highlights.",
+    "constraints": [
+      "Blade count and curvature influence shape."
+    ],
+    "reference_assets": [
+      {
+        "path": "assets/diagrams/polygon-bokeh.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "conceptual_optical_characteristic",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial concept; no lens-specific measurement"
+  },
+  {
+    "id": "optics.cat-eye",
+    "name": "Cat-eye bokeh",
+    "definition": "Off-axis blur discs become clipped or elliptical due to pupil obstruction.",
+    "constraints": [
+      "Changes with aperture and field position."
+    ],
+    "reference_assets": [
+      {
+        "path": "assets/diagrams/cat-eye.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "conceptual_optical_characteristic",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial concept; no lens-specific measurement"
+  },
+  {
+    "id": "optics.swirl",
+    "name": "Swirly bokeh",
+    "definition": "Field-dependent off-axis blur orientation produces apparent rotation around frame center.",
+    "constraints": [
+      "Depends on scene geometry, field curvature and optical design."
+    ],
+    "reference_assets": [
+      {
+        "path": "assets/diagrams/swirl.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "conceptual_optical_characteristic",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial concept; no lens-specific measurement"
+  },
+  {
+    "id": "optics.ghost",
+    "name": "Ghost flare",
+    "definition": "Internal reflections create displaced images of bright sources.",
+    "constraints": [
+      "Source angle, coatings and optical construction matter."
+    ],
+    "reference_assets": [
+      {
+        "path": "assets/diagrams/ghost.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "conceptual_optical_characteristic",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial concept; no lens-specific measurement"
+  },
+  {
+    "id": "optics.veiling-flare",
+    "name": "Veiling flare",
+    "definition": "Scattered stray light reduces contrast across an image region.",
+    "constraints": [
+      "Distinguish from haze or deliberately lifted grading."
+    ],
+    "reference_assets": [
+      {
+        "path": "assets/diagrams/veiling-flare.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "conceptual_optical_characteristic",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial concept; no lens-specific measurement"
+  },
+  {
+    "id": "optics.focus-breathing",
+    "name": "Focus breathing",
+    "definition": "Angle of view or magnification changes during focus adjustment.",
+    "constraints": [
+      "Evaluate with a fixed camera and measured focus distances."
+    ],
+    "reference_assets": [
+      {
+        "path": "assets/diagrams/focus-breathing.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "conceptual_optical_characteristic",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial concept; no lens-specific measurement"
+  },
+  {
+    "id": "optics.depth-of-field",
+    "name": "Depth of field",
+    "definition": "Range around focus judged acceptably sharp for a chosen viewing criterion.",
+    "constraints": [
+      "Depends on aperture, magnification, focus distance and circle of confusion."
+    ],
+    "reference_assets": [
+      {
+        "path": "assets/diagrams/depth-of-field.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "conceptual_optical_characteristic",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial concept; no lens-specific measurement"
+  },
+  {
+    "id": "optics.anamorphic",
+    "name": "Anamorphic squeeze",
+    "definition": "Different magnification along two image axes requires desqueeze for intended geometry.",
+    "constraints": [
+      "Record squeeze factor and recording mode; not merely a crop."
+    ],
+    "reference_assets": [
+      {
+        "path": "assets/diagrams/anamorphic.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "conceptual_optical_characteristic",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial concept; no lens-specific measurement"
+  }
+]

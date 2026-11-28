@@ -1,0 +1,31 @@
+[
+  {
+    "id": "source.bokeh.example",
+    "concept_id": "optics.round-bokeh",
+    "url": "https://commons.wikimedia.org/wiki/File:Bokeh_Example.jpg",
+    "creator": "JWCreations",
+    "license": "CC-BY-SA-3.0",
+    "origin": "photography",
+    "availability": "indexed_not_vendored",
+    "note": "Source describes Canon 85 mm f/1.8 prime; inspect and verify actual image."
+  },
+  {
+    "id": "source.ca.macro",
+    "concept_id": "optics.lateral-ca",
+    "url": "https://commons.wikimedia.org/wiki/File:Chromatic_aberration_in_a_macro_photo.jpg",
+    "creator": "Acagastya",
+    "license": "CC0-1.0",
+    "origin": "photography",
+    "availability": "indexed_not_vendored",
+    "note": "Exact aberration subtype needs image inspection."
+  },
+  {
+    "id": "source.flare.ghost",
+    "concept_id": "optics.ghost",
+    "url": "https://commons.wikimedia.org/wiki/File:Flare_and_Ghost.jpg",
+    "license": "CC0-1.0",
+    "origin": "photography",
+    "availability": "indexed_not_vendored",
+    "note": "Verify creator, image and metadata before import."
+  }
+]

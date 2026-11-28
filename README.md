@@ -140,3 +140,8 @@ See [RIGHTS.md](RIGHTS.md). Existing upstream attribution and license notices ar
 ## Human Pose Registry (public)
 
 [Human Pose Registry v0.1](registries/pose/README.md) · [Visual gallery](registries/pose/GALLERY.md). 94 English pose identities, 94 actual CC0 mannequin WebP files, 406 indexed upstream views. Synthetic pose references, not authentic human photography; additional views and real-world media remain pending.
+
+## Lens and Lighting Registries (public)
+
+- [Lens Registry](registries/lens/README.md): 965 source lens profiles, 16 original Lensfun XML files, 18 optical concepts and explanatory SVGs. Profile counts are not unique hardware models. CC BY-SA 3.0 applies to Lensfun data and its derivatives.
+- [Lighting Registry](registries/lighting/README.md): 20 setup records and 20 explanatory SVG diagrams. Authentic photographic examples and fixture specifications remain pending.

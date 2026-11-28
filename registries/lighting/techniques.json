@@ -1,0 +1,562 @@
+[
+  {
+    "id": "lighting.butterfly",
+    "name": "Butterfly / Paramount lighting",
+    "category": "lighting_setup",
+    "definition": "Key above the camera axis; small centered nose shadow.",
+    "observable_characteristics": "Symmetrical shadow beneath nose; both cheeks illuminated.",
+    "applications": "Portraits, glamour, controlled studio dialogue.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 0,
+      "elevation_degrees": 40,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/butterfly.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.loop",
+    "name": "Loop lighting",
+    "category": "lighting_setup",
+    "definition": "Key offset moderately from camera axis and raised.",
+    "observable_characteristics": "Nose shadow falls sideways and down without joining cheek shadow.",
+    "applications": "Natural portrait and conversational coverage.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 35,
+      "elevation_degrees": 30,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/loop.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.rembrandt",
+    "name": "Rembrandt lighting",
+    "category": "lighting_setup",
+    "definition": "Key raised and offset; adjust until nose and cheek shadows connect.",
+    "observable_characteristics": "A lit triangle remains below the far eye.",
+    "applications": "Dramatic portraits and character studies.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 55,
+      "elevation_degrees": 35,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/rembrandt.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.split",
+    "name": "Split lighting",
+    "category": "lighting_setup",
+    "definition": "Key approximately perpendicular to camera axis.",
+    "observable_characteristics": "One side of face primarily illuminated, opposite side in shadow.",
+    "applications": "Tense portraits and strong side motivation.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 90,
+      "elevation_degrees": 10,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/split.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.frontal",
+    "name": "Frontal lighting",
+    "category": "lighting_setup",
+    "definition": "Key close to viewing axis.",
+    "observable_characteristics": "Reduced visible surface shadows; potentially flat modeling.",
+    "applications": "Neutral documentary or direct-address framing.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 0,
+      "elevation_degrees": 5,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/frontal.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.three-quarter",
+    "name": "Three-quarter side lighting",
+    "category": "lighting_setup",
+    "definition": "Key from the front-side quadrant.",
+    "observable_characteristics": "Visible cheek modeling and directional shadows.",
+    "applications": "General narrative coverage.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 45,
+      "elevation_degrees": 25,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/three-quarter.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.backlight",
+    "name": "Backlight",
+    "category": "lighting_setup",
+    "definition": "Key behind subject relative to camera.",
+    "observable_characteristics": "Edge illumination with darker camera-facing surfaces.",
+    "applications": "Separation, silhouettes and motivated windows.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 180,
+      "elevation_degrees": 25,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/backlight.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.rim",
+    "name": "Rim lighting",
+    "category": "lighting_setup",
+    "definition": "Light from the rear-side quadrant.",
+    "observable_characteristics": "Narrow illuminated boundary on subject contour.",
+    "applications": "Subject separation; avoid unsupported outline glow.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 135,
+      "elevation_degrees": 20,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/rim.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.top",
+    "name": "Top lighting",
+    "category": "lighting_setup",
+    "definition": "Key nearly overhead.",
+    "observable_characteristics": "Shadow below brow, nose and chin; eyes may fall into shade.",
+    "applications": "Overhead practicals and oppressive spaces.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 0,
+      "elevation_degrees": 85,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/top.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.under",
+    "name": "Underlighting",
+    "category": "lighting_setup",
+    "definition": "Key below face level.",
+    "observable_characteristics": "Upward shadows contrary to conventional daylight direction.",
+    "applications": "Motivated low practicals and stylized unease.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 0,
+      "elevation_degrees": -35,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/under.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.short",
+    "name": "Short lighting",
+    "category": "lighting_setup",
+    "definition": "Subject turned away from the camera toward light; light hits narrower visible cheek.",
+    "observable_characteristics": "Larger visible cheek predominantly in shade.",
+    "applications": "Facial modeling and dramatic portraits.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 55,
+      "elevation_degrees": 30,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/short.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.broad",
+    "name": "Broad lighting",
+    "category": "lighting_setup",
+    "definition": "Subject turned so light hits broader visible cheek.",
+    "observable_characteristics": "Larger visible cheek illuminated.",
+    "applications": "Open portrait styling.",
+    "illustrative_geometry": {
+      "azimuth_degrees": -55,
+      "elevation_degrees": 30,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/broad.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.three-point",
+    "name": "Three-point lighting",
+    "category": "lighting_setup",
+    "definition": "Key front-side, fill opposite and back light behind.",
+    "observable_characteristics": "Key models form; fill controls contrast; back separates.",
+    "applications": "Controlled interviews and narrative sets.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 45,
+      "elevation_degrees": 30,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/three-point.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.negative-fill",
+    "name": "Negative fill",
+    "category": "lighting_setup",
+    "definition": "Key from one side; black flag on opposing side absorbs bounce.",
+    "observable_characteristics": "Darker shadow side without adding another light.",
+    "applications": "Naturalistic contrast control.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 45,
+      "elevation_degrees": 30,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/negative-fill.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.silhouette",
+    "name": "Silhouette lighting",
+    "category": "lighting_setup",
+    "definition": "Bright background behind unlit subject; control front spill.",
+    "observable_characteristics": "Dark subject shape against brighter background.",
+    "applications": "Graphic storytelling and concealed identity.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 180,
+      "elevation_degrees": 0,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/silhouette.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.motivated-window",
+    "name": "Motivated window lighting",
+    "category": "lighting_setup",
+    "definition": "Large source from plausible window position.",
+    "observable_characteristics": "Directional light with penumbra dependent on window size and distance.",
+    "applications": "Naturalistic interiors.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 65,
+      "elevation_degrees": 20,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/motivated-window.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.bounce",
+    "name": "Bounce lighting",
+    "category": "lighting_setup",
+    "definition": "Aim source into reflective surface rather than directly at subject.",
+    "observable_characteristics": "Broad apparent source; softer modeling if bounce surface is large.",
+    "applications": "Naturalistic fill and soft interiors.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 45,
+      "elevation_degrees": 20,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/bounce.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.practical",
+    "name": "Practical motivated lighting",
+    "category": "lighting_setup",
+    "definition": "Visible light fixture motivates illumination; augmentation must match direction and color.",
+    "observable_characteristics": "Shadows and brightness consistent with visible fixture.",
+    "applications": "Narrative interiors and nighttime scenes.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 45,
+      "elevation_degrees": 0,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/practical.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.cross",
+    "name": "Cross lighting",
+    "category": "lighting_setup",
+    "definition": "Two sources from opposing side directions.",
+    "observable_characteristics": "Both edges or planes lit; central modeling depends on overlap.",
+    "applications": "Multi-subject coverage; avoid unmotivated double shadows.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 90,
+      "elevation_degrees": 15,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/cross.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  },
+  {
+    "id": "lighting.book",
+    "name": "Book lighting",
+    "category": "lighting_setup",
+    "definition": "Source bounced then passed through diffusion.",
+    "observable_characteristics": "Large soft apparent source; exposure reduced by bounce and diffusion.",
+    "applications": "Close portrait and naturalistic beauty lighting.",
+    "illustrative_geometry": {
+      "azimuth_degrees": 45,
+      "elevation_degrees": 20,
+      "coordinate_system": "camera-relative, positive camera right",
+      "status": "example_not_prescription"
+    },
+    "references": [
+      {
+        "path": "assets/diagrams/book.svg",
+        "media_type": "image/svg+xml",
+        "origin": "original_explanatory_diagram",
+        "reference_purpose": "light_placement",
+        "authentic_photography": false
+      }
+    ],
+    "verification_status": "editorial_reference; not measured photometry",
+    "evaluation": [
+      "Check actual shadow direction against motivated light source.",
+      "Adjust placement for face orientation, source size, distance and exposure."
+    ]
+  }
+]

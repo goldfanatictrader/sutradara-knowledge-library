@@ -1,0 +1,24 @@
+[
+  {
+    "id": "source.rembrandt.setup",
+    "url": "https://commons.wikimedia.org/wiki/File:Rembrandt_lighting.png",
+    "license": "public domain dedication by Sivius",
+    "origin": "upstream setup diagram",
+    "availability": "indexed_not_vendored"
+  },
+  {
+    "id": "source.lumogeny.lightlab",
+    "url": "https://lumogeny.com/light-lab/",
+    "license": "per-image review required",
+    "origin": "lighting education examples",
+    "availability": "indexed_not_vendored"
+  },
+  {
+    "id": "source.hdr.samples",
+    "url": "https://github.com/aaron-rust/hdr-sample-images",
+    "license": "CC0-1.0 for image files",
+    "origin": "real Nikon Z8 photographs, developed HDR/SDR",
+    "availability": "indexed_not_vendored",
+    "note": "Git LFS objects not available through ordinary blob fetch; not a controlled lighting pattern set."
+  }
+]
