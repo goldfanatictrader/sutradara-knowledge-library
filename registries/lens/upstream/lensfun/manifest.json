@@ -1,0 +1,103 @@
+{
+  "license": "CC-BY-SA-3.0",
+  "source": "https://github.com/lensfun/lensfun",
+  "profiles": 965,
+  "files": [
+    {
+      "file": "slr-canon.xml",
+      "sha": "cc519803539cfd4f7fe774afb559e79d5a719891",
+      "count": 169,
+      "source_url": "https://github.com/lensfun/lensfun/blob/master/data/db/slr-canon.xml"
+    },
+    {
+      "file": "mil-canon.xml",
+      "sha": "b2c08f37fd76400701a644bccbbe1a6191999876",
+      "count": 45,
+      "source_url": "https://github.com/lensfun/lensfun/blob/master/data/db/mil-canon.xml"
+    },
+    {
+      "file": "slr-nikon.xml",
+      "sha": "9814c910d6060d83e8f2854ecbe8770a8d2cbb68",
+      "count": 170,
+      "source_url": "https://github.com/lensfun/lensfun/blob/master/data/db/slr-nikon.xml"
+    },
+    {
+      "file": "mil-nikon.xml",
+      "sha": "59a51c3adfb999d1789cd0c961ebae5df96352ed",
+      "count": 45,
+      "source_url": "https://github.com/lensfun/lensfun/blob/master/data/db/mil-nikon.xml"
+    },
+    {
+      "file": "mil-sony.xml",
+      "sha": "60dded198e719c628226208d30028f199ff6743c",
+      "count": 61,
+      "source_url": "https://github.com/lensfun/lensfun/blob/master/data/db/mil-sony.xml"
+    },
+    {
+      "file": "slr-sony.xml",
+      "sha": "5d0214895a810853c945245eebad5cea7b199818",
+      "count": 23,
+      "source_url": "https://github.com/lensfun/lensfun/blob/master/data/db/slr-sony.xml"
+    },
+    {
+      "file": "mil-fujifilm.xml",
+      "sha": "c52d2fb4812fbe2ab37b3d004890c966e2b28280",
+      "count": 46,
+      "source_url": "https://github.com/lensfun/lensfun/blob/master/data/db/mil-fujifilm.xml"
+    },
+    {
+      "file": "mil-panasonic.xml",
+      "sha": "1965d4c35172351f1b39279322d3b2b7b194c1e6",
+      "count": 57,
+      "source_url": "https://github.com/lensfun/lensfun/blob/master/data/db/mil-panasonic.xml"
+    },
+    {
+      "file": "slr-sigma.xml",
+      "sha": "61bca05f0569ac320ea60bd85a16ae4f346c2913",
+      "count": 105,
+      "source_url": "https://github.com/lensfun/lensfun/blob/master/data/db/slr-sigma.xml"
+    },
+    {
+      "file": "slr-tamron.xml",
+      "sha": "e58e72c9c5cfb8035f8cc88b65ec9e61131179b9",
+      "count": 53,
+      "source_url": "https://github.com/lensfun/lensfun/blob/master/data/db/slr-tamron.xml"
+    },
+    {
+      "file": "slr-tokina.xml",
+      "sha": "4f7893eb5d2091e62015f0ca526d8cd3e598b508",
+      "count": 28,
+      "source_url": "https://github.com/lensfun/lensfun/blob/master/data/db/slr-tokina.xml"
+    },
+    {
+      "file": "slr-pentax.xml",
+      "sha": "9c99b483b43df29f2ca4a963799a3bfa727997dd",
+      "count": 88,
+      "source_url": "https://github.com/lensfun/lensfun/blob/master/data/db/slr-pentax.xml"
+    },
+    {
+      "file": "mil-olympus.xml",
+      "sha": "6e008091155ad1433d78acc6c3e3378289742d49",
+      "count": 32,
+      "source_url": "https://github.com/lensfun/lensfun/blob/master/data/db/mil-olympus.xml"
+    },
+    {
+      "file": "mil-leica.xml",
+      "sha": "454a22d975cc5154b68a2c6f2ae3f54165bb32d8",
+      "count": 7,
+      "source_url": "https://github.com/lensfun/lensfun/blob/master/data/db/mil-leica.xml"
+    },
+    {
+      "file": "slr-zeiss.xml",
+      "sha": "49992b4f3098e95209c6882a6317784360d3100b",
+      "count": 20,
+      "source_url": "https://github.com/lensfun/lensfun/blob/master/data/db/slr-zeiss.xml"
+    },
+    {
+      "file": "mil-samyang.xml",
+      "sha": "5b91719e62463595ec7c4bd1b03808e69e2182f4",
+      "count": 16,
+      "source_url": "https://github.com/lensfun/lensfun/blob/master/data/db/mil-samyang.xml"
+    }
+  ]
+}
