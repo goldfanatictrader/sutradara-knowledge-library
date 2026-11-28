@@ -1,0 +1,22 @@
+{
+  "component_files_checked": 74,
+  "database_counts": {
+    "registries/audiovisual/registry.sqlite": {
+      "entries": 3131,
+      "registries": 36,
+      "sources": 45,
+      "redirects": 79,
+      "relations": 176,
+      "relation_candidates": 23
+    },
+    "registries/camera/output/cameras.sqlite": {
+      "cameras": 794,
+      "observations": 829,
+      "visual_samples": 29
+    },
+    "support/knowledge_base/knowledge_base.sqlite": {}
+  },
+  "bundled_media_files": 0,
+  "errors": [],
+  "scope": "Snapshot integrity, not factual verification or completeness"
+}

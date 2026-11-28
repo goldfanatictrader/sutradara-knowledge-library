@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sutradara Reference Asset (proposed v1)",
+  "type": "object",
+  "required": ["asset_id", "concept_ids", "media_type", "origin", "processing_state", "availability", "source_url", "rights", "reference_roles", "verification_status"],
+  "properties": {
+    "asset_id": {"type":"string","minLength":1},
+    "concept_ids": {"type":"array","items":{"type":"string"},"minItems":1,"uniqueItems":true},
+    "media_type": {"enum":["image","video","audio","diagram","document","raw"]},
+    "origin": {"enum":["authentic_capture","authentic_document","synthetic_example","unknown"]},
+    "processing_state": {"enum":["sooc_jpeg","embedded_raw_jpeg","neutral_raw_render","ungraded_log_frame","display_transformed_frame","graded_frame","diagram","synthetic_example","original_raw","original_video","original_audio","other","unknown"]},
+    "availability": {"enum":["indexed_only","local_verified","remote_verified","unavailable","quarantined"]},
+    "source_url": {"type":["string","null"]},
+    "local_path": {"type":["string","null"]},
+    "object_uri": {"type":["string","null"]},
+    "sha256": {"type":["string","null"],"pattern":"^[a-f0-9]{64}$"},
+    "rights": {"type":"object","required":["license","internal_use","generation_input","redistribution"],"properties":{"license":{"type":["string","null"]},"rights_holder":{"type":["string","null"]},"permission_evidence":{"type":["string","null"]},"internal_use":{"enum":["permitted","prohibited","unknown"]},"generation_input":{"enum":["permitted","prohibited","unknown"]},"redistribution":{"enum":["permitted","prohibited","unknown"]}}},
+    "reference_roles": {"type":"array","items":{"type":"string"},"minItems":1},
+    "capture_metadata": {"type":"object"},
+    "observed_features": {"type":"array","items":{"type":"string"}},
+    "limitations": {"type":"array","items":{"type":"string"}},
+    "parent_asset_id": {"type":["string","null"]},
+    "processing_history": {"type":"array","items":{"type":"object"}},
+    "verification_status": {"enum":["unreviewed","source_checked","asset_checked","expert_reviewed","rejected"]}
+  },
+  "allOf": [
+    {"if":{"properties":{"availability":{"const":"local_verified"}}},"then":{"required":["local_path","sha256"],"properties":{"local_path":{"type":"string","minLength":1},"sha256":{"type":"string"}}}},
+    {"if":{"properties":{"availability":{"const":"remote_verified"}}},"then":{"required":["object_uri","sha256"],"properties":{"object_uri":{"type":"string","minLength":1},"sha256":{"type":"string"}}}}
+  ]
+}
