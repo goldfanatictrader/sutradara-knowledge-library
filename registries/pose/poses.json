@@ -22,7 +22,8 @@
         "source_path": "images/line/w900/std_P001_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P001_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P001_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "58dabae2c63a6f0ea89e96627aebc106da88bd95"
       },
       {
         "angle": "side",
@@ -70,7 +71,8 @@
         "source_path": "images/line/w900/std_P002_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P002_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P002_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "0390fb1ff88d9893f62008331fa890746a0aa986"
       },
       {
         "angle": "side",
@@ -118,7 +120,8 @@
         "source_path": "images/line/w900/std_P003_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P003_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P003_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "98ddc235f67a2775b0eff6218a52298dde82f46f"
       },
       {
         "angle": "side",
@@ -166,7 +169,8 @@
         "source_path": "images/line/w900/std_P004_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P004_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P004_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "63d4d8d0cdcab437988b0677ba3d98d8b66fe678"
       },
       {
         "angle": "side",
@@ -207,7 +211,8 @@
         "source_path": "images/line/w900/std_P005_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P005_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P005_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "4f6630fd1cce147abcba8c63ccb26a527a4bf741"
       },
       {
         "angle": "side",
@@ -255,7 +260,8 @@
         "source_path": "images/line/w900/std_P006_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P006_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P006_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "d1315b768005119693e3b92aeae0bcf659be5947"
       },
       {
         "angle": "side",
@@ -296,7 +302,8 @@
         "source_path": "images/line/w900/std_P007_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P007_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P007_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "27ce777d73f42f29887f26e9b02eef6507e6cef4"
       },
       {
         "angle": "side",
@@ -344,7 +351,8 @@
         "source_path": "images/line/w900/std_P008_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P008_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P008_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "5be15868ad3ca2e43ded0dbb4368488ff568255d"
       },
       {
         "angle": "side",
@@ -385,7 +393,8 @@
         "source_path": "images/line/w900/std_P009_front.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P009_front.webp",
         "repository_path": "registries/pose/assets/line/std_P009_front.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "41c5bb9de8958d7b1da5bd9feea4848036d0cc63"
       },
       {
         "angle": "side",
@@ -433,7 +442,8 @@
         "source_path": "images/line/w900/std_P010_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P010_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P010_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "da589cdb4f6ac05d51d2e0b21c1155ddd15b065f"
       },
       {
         "angle": "side",
@@ -481,7 +491,8 @@
         "source_path": "images/line/w900/std_P011_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P011_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P011_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "97e9eb56efc84b22dc9b726f107016179a642120"
       },
       {
         "angle": "side",
@@ -529,7 +540,8 @@
         "source_path": "images/line/w900/std_P012_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P012_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P012_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "e9d2af5a75d2b9dfa867f2084df27828cf81ea08"
       },
       {
         "angle": "side",
@@ -570,7 +582,8 @@
         "source_path": "images/line/w900/std_P013_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P013_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P013_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "ce99ab12a21a6b840e751580580ca0167d07cdbc"
       },
       {
         "angle": "side",
@@ -611,7 +624,8 @@
         "source_path": "images/line/w900/std_P014_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P014_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P014_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "00c23947e0a8bebb6d886a252904116750f08550"
       },
       {
         "angle": "side",
@@ -659,7 +673,8 @@
         "source_path": "images/line/w900/std_P015_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P015_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P015_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "41d99d0d0546c9f9e410fca847df30025c8f857a"
       },
       {
         "angle": "side",
@@ -700,7 +715,8 @@
         "source_path": "images/line/w900/std_P016_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P016_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P016_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "869094dfe1676c9c2503ee3880b075b1b5311dac"
       },
       {
         "angle": "side",
@@ -748,7 +764,8 @@
         "source_path": "images/line/w900/std_P017_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P017_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P017_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "cf16f3f66069fb9404dfd92f59f080b322453d3d"
       },
       {
         "angle": "side",
@@ -789,7 +806,8 @@
         "source_path": "images/line/w900/std_P018_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P018_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P018_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "60c5f3babd54be03555dd381f1bb1ac66cf107a6"
       },
       {
         "angle": "side",
@@ -837,7 +855,8 @@
         "source_path": "images/line/w900/std_P019_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P019_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P019_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "f1c69fc8b8e0ecc9310a467db673428826186c5f"
       },
       {
         "angle": "side",
@@ -871,7 +890,8 @@
         "source_path": "images/line/w900/std_P020_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P020_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P020_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "7f867742e5fbb7b29e89d78f254c5c20f9aa3e2f"
       },
       {
         "angle": "side",
@@ -919,7 +939,8 @@
         "source_path": "images/line/w900/std_P021_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P021_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P021_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "60b94f1ea9b89537bdb29d196d62e78745a9caa1"
       },
       {
         "angle": "side",
@@ -967,7 +988,8 @@
         "source_path": "images/line/w900/std_P022_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P022_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P022_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "021e96f8b5026d7c48e4f1e3e3b11785aaa0469a"
       },
       {
         "angle": "side",
@@ -1001,7 +1023,8 @@
         "source_path": "images/line/w900/std_P024_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P024_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P024_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "8943fab5c3bbe4ad37742baad04f5a228dc39e24"
       },
       {
         "angle": "side",
@@ -1049,7 +1072,8 @@
         "source_path": "images/line/w900/std_P025_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P025_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P025_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "6544560645e7f69beed6e883e9ffcb1abeee6460"
       },
       {
         "angle": "side",
@@ -1090,7 +1114,8 @@
         "source_path": "images/line/w900/std_P026_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P026_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P026_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "8e2ed8ec370bdb735232deb3ffc1e1952c451e0b"
       },
       {
         "angle": "side",
@@ -1138,7 +1163,8 @@
         "source_path": "images/line/w900/std_P027_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P027_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P027_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "7caeeb219aa9ba61ca5a75584fe8ab4bafbc823f"
       },
       {
         "angle": "side",
@@ -1179,7 +1205,8 @@
         "source_path": "images/line/w900/std_P029_front.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P029_front.webp",
         "repository_path": "registries/pose/assets/line/std_P029_front.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "897f23b50a875b836c592d53d2a31fee376382ba"
       },
       {
         "angle": "side",
@@ -1227,7 +1254,8 @@
         "source_path": "images/line/w900/std_P030_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P030_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P030_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "e8ae3ee169b84c9ad87f5fb9130d46e5b588808d"
       },
       {
         "angle": "side",
@@ -1254,7 +1282,8 @@
         "source_path": "images/line/w900/std_P031_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P031_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P031_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "1712d2e65fc4f5683fc41c1cccca1f4675b24b7e"
       },
       {
         "angle": "side",
@@ -1288,7 +1317,8 @@
         "source_path": "images/line/w900/std_P032_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P032_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P032_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "53717b7d6a2085c927cc4a3dc2f76905ed1c5896"
       },
       {
         "angle": "side",
@@ -1329,7 +1359,8 @@
         "source_path": "images/line/w900/std_P033_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P033_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P033_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "6fd46efb134b500c2659ae1c2219b29b69c1e62c"
       },
       {
         "angle": "side",
@@ -1356,7 +1387,8 @@
         "source_path": "images/line/w900/std_P034_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P034_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P034_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "661d1fa73dc83796a80fad860af20ed2b91a2290"
       }
     ]
   },
@@ -1383,7 +1415,8 @@
         "source_path": "images/line/w900/std_P035_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P035_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P035_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "ba45d4071ff7aeaa1fa82f820f7d76a891990b41"
       },
       {
         "angle": "side",
@@ -1417,7 +1450,8 @@
         "source_path": "images/line/w900/std_P036_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P036_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P036_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "d97cdfb8181c12d40ad5673a7ccea1dd5e7a9a60"
       },
       {
         "angle": "side",
@@ -1458,7 +1492,8 @@
         "source_path": "images/line/w900/std_P037_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P037_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P037_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "80235b632719704be3d67a513b7c7e5da9d85de0"
       },
       {
         "angle": "side",
@@ -1499,7 +1534,8 @@
         "source_path": "images/line/w900/std_P039_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P039_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P039_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "86366979d41abdc66deb8be61549da5f6a96351d"
       },
       {
         "angle": "side",
@@ -1540,7 +1576,8 @@
         "source_path": "images/line/w900/std_P040_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P040_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P040_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "616c4c78ce5f16eb6144ae76e8751315d312dc41"
       },
       {
         "angle": "side",
@@ -1574,7 +1611,8 @@
         "source_path": "images/line/w900/std_P041_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P041_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P041_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "4514094e237e6facb3125f5320466043ef98efbf"
       },
       {
         "angle": "side",
@@ -1615,7 +1653,8 @@
         "source_path": "images/line/w900/std_P042_diag.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P042_diag.webp",
         "repository_path": "registries/pose/assets/line/std_P042_diag.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "ab8ae6b7b3f87d86b8922ad89d4f9ab5f419712b"
       },
       {
         "angle": "side",
@@ -1649,7 +1688,8 @@
         "source_path": "images/line/w900/std_P043_front.webp",
         "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P043_front.webp",
         "repository_path": "registries/pose/assets/line/std_P043_front.webp",
-        "availability": "upstream_reference_not_yet_vendored"
+        "availability": "vendored",
+        "git_blob_sha": "d0961f2ca0d03b0e5b52e16614b9ab05c87aba04"
       },
       {
         "angle": "below",
