@@ -10,9 +10,20 @@ A video agent should not rely on ambiguous words such as “cinematic”, a came
 
 ## Public release scope
 
-This public repository contains documentation, operating contracts, a reference schema, and two licensed upstream camera catalogs. See [camera upstream sources](registries/camera/upstream/README.md): OpenMVG (3,639 rows, MIT) and CrateCamDB (341 entries including non-camera entities, CC BY 4.0). These upstream files are not the normalized camera registry. Inventory counts below describe the full local snapshot, not the files published here. The original normalized databases, scripts and legacy snapshots are not yet published; mixed-source data requires redistribution review. No reference media are published. Quick-start commands referencing withheld components require the local bundle.
+This public repository contains documentation, operating contracts, reference schemas, two licensed upstream camera catalogs, 94 actual synthetic pose reference images, 16 Lensfun XML catalogs, and 38 original optics and lighting diagrams. See [camera upstream sources](registries/camera/upstream/README.md), [pose gallery](registries/pose/GALLERY.md), [lens registry](registries/lens/README.md), and [lighting registry](registries/lighting/README.md). The full local inventory below is not the public inventory. The mixed-source normalized camera and audiovisual databases and legacy snapshots remain unpublished pending redistribution review. No authentic photographic or motion reference media have yet been published. The lens index builder is published but has not yet been executed in this release. Quick-start commands referencing withheld components require the local bundle.
 
-## Current inventory (full local snapshot)
+## Current public inventory
+
+| Component | Published scope |
+| --- | --- |
+| Camera upstream catalogs | OpenMVG: 3,639 rows; CrateCamDB: 341 entries (including non-camera entities) |
+| Human Pose | 94 poses, 94 WebP images, 406 indexed views |
+| Lens hardware | 965 Lensfun profile elements in 16 XML files, not unique models |
+| Optical characteristics | 18 concepts and 18 SVG diagrams |
+| Lighting | 20 setups and 20 SVG diagrams |
+| Authentic photography and video | Source indices only |
+
+## Current inventory (initial full local snapshot)
 
 | Component | Included | Status |
 | --- | --- | --- |
@@ -48,7 +59,7 @@ flowchart TD
     Q -->|Approve| O[Production output]
 ```
 
-The existing repository implements the registry and basic retrieval layer. Reference retrieval, multimodal inspection, provider conditioning and automated critique are intended architecture, not shipped features.
+The initial local bundle implements a basic lexical retrieval layer; this public repository currently exposes upstream data, reference images, diagrams, and a lens index builder. Reference retrieval, multimodal inspection, provider conditioning and automated critique are intended architecture, not shipped features.
 
 ## Repository layout
 
@@ -74,7 +85,15 @@ sutradara-knowledge-library/
 └── .gitignore
 ```
 
-## Quick start
+## Quick start (public repository)
+
+Browse the galleries linked above. To build the lens profile index locally with Python 3.10+ and SQLite FTS5:
+
+```bash
+python registries/lens/build_index.py
+```
+
+The following legacy commands require the original local bundle, not just this public clone.
 
 Python 3.10+ with SQLite FTS5. From the repository root:
 
