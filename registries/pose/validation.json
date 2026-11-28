@@ -1,0 +1,21 @@
+{
+  "poses": 94,
+  "full_body": 69,
+  "upper_body": 25,
+  "categories": {
+    "Sitting": 14,
+    "Standing": 14,
+    "Kneeling": 9,
+    "Side sit / W-sit": 8,
+    "Lying": 7,
+    "Squatting": 6,
+    "Leaning forward": 6,
+    "Arching back": 2,
+    "Twist": 3,
+    "Cute": 25
+  },
+  "vendored_images": 94,
+  "source_indexed_views": 406,
+  "authentic_photo_files": 0,
+  "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1"
+}

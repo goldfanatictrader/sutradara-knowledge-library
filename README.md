@@ -137,3 +137,6 @@ See [ROADMAP.md](ROADMAP.md) for what exists, what is missing, priorities and me
 ## Rights
 
 See [RIGHTS.md](RIGHTS.md). Existing upstream attribution and license notices are preserved. No blanket open-source or media license is asserted. Review third-party terms before publishing this repository or distributing its contents.
+## Human Pose Registry (public)
+
+[Human Pose Registry v0.1](registries/pose/README.md) · [Visual gallery](registries/pose/GALLERY.md). 94 English pose identities, 94 actual CC0 mannequin WebP files, 406 indexed upstream views. Synthetic pose references, not authentic human photography; additional views and real-world media remain pending.

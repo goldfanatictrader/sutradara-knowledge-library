@@ -1,0 +1,29 @@
+[
+  {
+    "id": "source.muybridge.commons",
+    "title": "Eadweard Muybridge motion studies",
+    "url": "https://commons.wikimedia.org/wiki/Category:Motion_studies_by_Eadweard_Muybridge",
+    "origin": "historical photography",
+    "rights_status": "per-file review required; collection includes public-domain material",
+    "availability": "source_index_only",
+    "note": "Select production-relevant and appropriately clothed human sequences; verify individual file rights and content before ingest."
+  },
+  {
+    "id": "source.muybridge.loc.walking",
+    "title": "Animal locomotion: walking",
+    "url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion_LCCN92502807.jpg",
+    "origin": "historical photography",
+    "rights_status": "Public Domain Mark on source page",
+    "availability": "source_index_only",
+    "note": "Review individual image content and pose applicability before ingestion."
+  },
+  {
+    "id": "source.muybridge.loc.running",
+    "title": "Animal locomotion: running",
+    "url": "https://commons.wikimedia.org/wiki/File:Animal_locomotion_LCCN98514126.jpg",
+    "origin": "historical photography",
+    "rights_status": "Public Domain Mark on source page",
+    "availability": "source_index_only",
+    "note": "Review individual image content and pose applicability before ingestion."
+  }
+]
