@@ -1,0 +1,4066 @@
+[
+  {
+    "id": "pose.shisei.p001",
+    "name": "Sitting leaning back, one knee raised",
+    "category": "Sitting",
+    "series": "std",
+    "description": "sitting on the floor leaning back with her torso arched slightly backward, one knee raised and bent, the other leg extended forward, both hands resting on the floor behind her for support",
+    "source_id": "P001",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P001_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P001_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P001_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P001_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P001_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P001_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P001_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P001_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P001_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P001_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P001_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P001_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P001_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P001_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P001_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p002",
+    "name": "Sitting, one-hand support, legs swept forward",
+    "category": "Sitting",
+    "series": "std",
+    "description": "sitting on the floor with both legs swept together toward the front-left, leaning on one hand placed flat on the floor beside her for support, torso upright",
+    "source_id": "P002",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P002_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P002_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P002_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P002_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P002_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P002_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P002_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P002_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P002_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P002_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P002_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P002_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P002_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P002_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P002_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p003",
+    "name": "Sitting, hands behind, chest out",
+    "category": "Sitting",
+    "series": "std",
+    "description": "sitting on the floor with legs extended forward, both hands on the floor behind her supporting her, chest pushed out proudly",
+    "source_id": "P003",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P003_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P003_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P003_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P003_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P003_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P003_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P003_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P003_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P003_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P003_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P003_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P003_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P003_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P003_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P003_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p004",
+    "name": "Triangle sit, knees tilted left",
+    "category": "Sitting",
+    "series": "std",
+    "description": "sitting on the floor with her legs folded beneath her in a triangle shape, both knees tilted over to her left side, hands resting in her lap",
+    "source_id": "P004",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P004_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P004_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P004_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P004_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P004_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P004_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P004_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P004_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P004_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P004_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P004_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P004_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p005",
+    "name": "Sitting, one knee raised, hand in hair",
+    "category": "Sitting",
+    "series": "std",
+    "description": "sitting on the floor with one knee raised and bent, the other leg extended, one hand raised touching her hair",
+    "source_id": "P005",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P005_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P005_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P005_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P005_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P005_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P005_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P005_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P005_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P005_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P005_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P005_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P005_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P005_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P005_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P005_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p006",
+    "name": "Sitting, legs extended diagonally, hand on hip",
+    "category": "Sitting",
+    "series": "std",
+    "description": "sitting on the floor, both legs extended straight out diagonally to her left side together, one hand resting on her hip, her other arm extended behind her with the hand on the floor supporting her upright torso",
+    "source_id": "P006",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P006_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P006_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P006_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P006_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P006_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P006_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P006_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P006_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P006_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P006_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P006_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P006_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p007",
+    "name": "Lying prone propped on both elbows",
+    "category": "Sitting",
+    "series": "std",
+    "description": "lying prone on the floor propped up on both elbows, upper body lifted, legs stretched out straight behind her",
+    "source_id": "P007",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P007_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P007_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P007_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P007_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P007_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P007_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P007_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P007_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P007_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P007_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P007_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P007_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P007_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P007_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P007_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p008",
+    "name": "Sitting, knees up, hands behind head",
+    "category": "Sitting",
+    "series": "std",
+    "description": "sitting on the floor with both knees raised and bent, feet flat on the floor, both hands clasped behind her head",
+    "source_id": "P008",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P008_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P008_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P008_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P008_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P008_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P008_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P008_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P008_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P008_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P008_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P008_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P008_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P008_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P008_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P008_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p009",
+    "name": "Sitting leaning right on elbow",
+    "category": "Sitting",
+    "series": "std",
+    "description": "sitting on the floor leaning over to her right side, propped up on her right elbow, legs extended together to her left",
+    "source_id": "P009",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P009_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P009_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P009_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P009_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P009_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P009_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P009_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P009_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P009_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P009_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P009_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P009_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p010",
+    "name": "Sitting, hand resting on ankle",
+    "category": "Sitting",
+    "series": "std",
+    "description": "sitting on the floor with both legs extended straight forward, leaning slightly forward with one hand resting gently on her ankle",
+    "source_id": "P010",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P010_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P010_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P010_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P010_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P010_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P010_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P010_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P010_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P010_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P010_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P010_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P010_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P010_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P010_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P010_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p011",
+    "name": "Sitting, hands behind head, chest arched",
+    "category": "Sitting",
+    "series": "std",
+    "description": "sitting on the floor with legs extended forward, both hands clasped behind her head, chest arched outward",
+    "source_id": "P011",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P011_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P011_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P011_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P011_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P011_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P011_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P011_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P011_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P011_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P011_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P011_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P011_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P011_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P011_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P011_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p012",
+    "name": "Sitting, one knee up, cheek on hand",
+    "category": "Sitting",
+    "series": "std",
+    "description": "sitting on the floor with one knee raised and bent, her elbow resting on the raised knee and her cheek resting on that hand in a thoughtful pose, the other leg extended",
+    "source_id": "P012",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P012_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P012_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P012_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P012_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P012_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P012_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P012_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P012_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P012_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P012_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P012_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P012_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p013",
+    "name": "Leaning back on hands, both legs lifted",
+    "category": "Sitting",
+    "series": "std",
+    "description": "sitting on the floor leaning back on both hands placed behind her, both legs lifted off the ground together, balancing on her seat",
+    "source_id": "P013",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P013_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P013_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P013_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P013_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P013_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P013_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P013_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P013_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P013_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P013_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P013_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P013_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P013_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P013_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P013_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p014",
+    "name": "Sitting, one knee up, holding ankle",
+    "category": "Sitting",
+    "series": "std",
+    "description": "sitting on the floor with one knee raised and bent, holding that leg's ankle with her hand, the other leg extended forward",
+    "source_id": "P014",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P014_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P014_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P014_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P014_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P014_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P014_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P014_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P014_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P014_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P014_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P014_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P014_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p015",
+    "name": "Standing contrapposto, hand on hip",
+    "category": "Standing",
+    "series": "std",
+    "description": "standing in a relaxed contrapposto pose with her weight on one leg, one hand resting on her hip, the other arm hanging relaxed",
+    "source_id": "P015",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P015_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P015_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P015_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P015_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P015_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P015_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P015_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P015_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P015_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P015_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P015_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P015_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p016",
+    "name": "Standing, both hands lifting hair",
+    "category": "Standing",
+    "series": "std",
+    "description": "standing with both hands raised to her head, fingers running through her hair and lifting it up",
+    "source_id": "P016",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P016_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P016_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P016_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P016_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P016_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P016_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P016_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P016_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P016_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P016_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P016_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P016_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P016_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P016_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P016_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p017",
+    "name": "Standing, looking back over shoulder",
+    "category": "Standing",
+    "series": "std",
+    "description": "standing with her body turned mostly away from the camera, looking back over her shoulder toward the camera",
+    "source_id": "P017",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P017_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P017_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P017_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P017_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P017_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P017_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P017_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P017_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P017_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P017_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P017_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P017_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p018",
+    "name": "Standing, both hands on hips",
+    "category": "Standing",
+    "series": "std",
+    "description": "standing straight facing forward with both hands placed firmly on her hips, elbows out, legs straight and slightly apart",
+    "source_id": "P018",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P018_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P018_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P018_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P018_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P018_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P018_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P018_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P018_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P018_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P018_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P018_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P018_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P018_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P018_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P018_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p019",
+    "name": "Standing, arms stretched overhead",
+    "category": "Standing",
+    "series": "std",
+    "description": "standing with both arms stretched straight up high overhead in a full-body stretch, legs straight",
+    "source_id": "P019",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P019_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P019_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P019_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P019_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P019_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P019_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P019_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P019_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P019_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p020",
+    "name": "Standing, one hand behind head",
+    "category": "Standing",
+    "series": "std",
+    "description": "standing with one hand resting on the back of her head, the other arm relaxed at her side",
+    "source_id": "P020",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P020_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P020_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P020_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P020_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P020_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P020_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P020_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P020_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P020_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P020_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P020_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P020_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P020_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P020_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P020_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p021",
+    "name": "Standing, hands at neck and thigh",
+    "category": "Standing",
+    "series": "std",
+    "description": "standing with one hand resting at her neck and collarbone, the other hand resting flat on her thigh",
+    "source_id": "P021",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P021_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P021_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P021_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P021_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P021_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P021_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P021_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P021_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P021_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P021_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P021_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P021_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P021_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P021_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P021_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p022",
+    "name": "Standing, arms behind, chest out",
+    "category": "Standing",
+    "series": "std",
+    "description": "standing with both arms pulled behind her back, chest pushed out proudly, legs straight",
+    "source_id": "P022",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P022_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P022_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P022_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P022_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P022_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P022_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P022_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P022_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P022_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p024",
+    "name": "Standing, one leg lifted behind",
+    "category": "Standing",
+    "series": "std",
+    "description": "standing balanced on one leg, the other leg lifted behind her with the knee bent and foot up",
+    "source_id": "P024",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P024_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P024_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P024_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P024_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P024_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P024_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P024_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P024_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P024_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P024_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P024_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P024_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P024_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P024_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P024_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p025",
+    "name": "Standing wide stance, hands on hips",
+    "category": "Standing",
+    "series": "std",
+    "description": "standing in a wide stance with legs apart, both hands on her hips, confident posture",
+    "source_id": "P025",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P025_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P025_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P025_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P025_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P025_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P025_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P025_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P025_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P025_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P025_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P025_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P025_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p026",
+    "name": "Standing, one arm up, hip pushed out",
+    "category": "Standing",
+    "series": "std",
+    "description": "standing with one arm raised up, her hip pushed out to one side in a playful pose",
+    "source_id": "P026",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P026_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P026_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P026_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P026_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P026_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P026_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P026_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P026_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P026_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P026_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P026_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P026_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P026_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P026_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P026_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p027",
+    "name": "Standing, both hands at nape",
+    "category": "Standing",
+    "series": "std",
+    "description": "standing with both hands raised behind her head, resting on the nape of her neck, elbows out",
+    "source_id": "P027",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P027_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P027_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P027_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P027_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P027_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P027_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P027_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P027_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P027_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P027_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P027_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P027_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P027_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P027_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P027_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p029",
+    "name": "Standing, hair flowing in the wind",
+    "category": "Standing",
+    "series": "std",
+    "description": "standing gracefully with her long hair flowing and billowing in the wind, arms relaxed",
+    "source_id": "P029",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P029_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P029_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P029_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P029_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P029_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P029_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P029_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P029_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P029_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P029_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P029_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P029_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p030",
+    "name": "Standing on tiptoe, arms in V",
+    "category": "Standing",
+    "series": "std",
+    "description": "standing on tiptoe with both arms raised diagonally upward in a V shape, legs straight",
+    "source_id": "P030",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P030_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P030_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P030_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P030_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P030_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P030_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P030_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P030_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P030_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p031",
+    "name": "Kneeling upright, hands on thighs",
+    "category": "Kneeling",
+    "series": "std",
+    "description": "kneeling upright on both knees on the floor, back straight, both hands resting flat on her thighs",
+    "source_id": "P031",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P031_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P031_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P031_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P031_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P031_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P031_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p032",
+    "name": "Kneeling, hands behind head",
+    "category": "Kneeling",
+    "series": "std",
+    "description": "kneeling upright on both knees, both hands clasped behind her head, elbows out",
+    "source_id": "P032",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P032_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P032_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P032_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P032_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P032_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P032_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P032_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P032_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P032_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P032_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P032_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P032_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p033",
+    "name": "Half-kneeling, hand on knee",
+    "category": "Kneeling",
+    "series": "std",
+    "description": "in a half-kneeling pose with one knee on the floor and the other foot planted flat in front with knee bent, one hand resting on her front knee",
+    "source_id": "P033",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P033_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P033_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P033_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P033_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P033_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P033_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P033_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P033_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P033_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p034",
+    "name": "Kneeling, upper body arched back",
+    "category": "Kneeling",
+    "series": "std",
+    "description": "kneeling on both knees, arching her upper body backward in a deep backbend, arms hanging relaxed",
+    "source_id": "P034",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P034_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P034_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P034_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p035",
+    "name": "Kneeling, arms stretched up",
+    "category": "Kneeling",
+    "series": "std",
+    "description": "kneeling on both knees with both arms stretched straight upward toward the ceiling",
+    "source_id": "P035",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P035_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P035_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P035_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P035_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P035_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P035_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P035_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P035_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P035_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p036",
+    "name": "Kneeling, one hand in hair, one on hip",
+    "category": "Kneeling",
+    "series": "std",
+    "description": "kneeling on both knees, one hand raised touching her hair, the other hand resting on her hip",
+    "source_id": "P036",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P036_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P036_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P036_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P036_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P036_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P036_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P036_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P036_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P036_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P036_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P036_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P036_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p037",
+    "name": "Half-kneeling, looking up",
+    "category": "Kneeling",
+    "series": "std",
+    "description": "in a half-kneeling pose with one knee on the floor and the other foot planted in front, face turned looking upward",
+    "source_id": "P037",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P037_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P037_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P037_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P037_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P037_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P037_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P037_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P037_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P037_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P037_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P037_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P037_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p039",
+    "name": "Kneeling, hands on hips, back arched",
+    "category": "Kneeling",
+    "series": "std",
+    "description": "kneeling on both knees with both hands on her hips, arching her back, chest out",
+    "source_id": "P039",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P039_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P039_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P039_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P039_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P039_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P039_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P039_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P039_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P039_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P039_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P039_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P039_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p040",
+    "name": "Kneeling, hips swayed, one arm raised",
+    "category": "Kneeling",
+    "series": "std",
+    "description": "kneeling on both knees with her hips swayed to one side, one arm raised up in the air",
+    "source_id": "P040",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P040_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P040_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P040_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P040_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P040_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P040_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P040_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P040_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P040_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p041",
+    "name": "W-sit, hands on thighs",
+    "category": "Side sit / W-sit",
+    "series": "std",
+    "description": "sitting on the floor in a W-sit with her legs folded out to both sides of her hips, back straight, both hands resting on her thighs",
+    "source_id": "P041",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P041_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P041_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P041_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P041_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P041_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P041_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P041_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P041_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P041_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P041_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P041_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P041_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p042",
+    "name": "W-sit, hands on floor in front",
+    "category": "Side sit / W-sit",
+    "series": "std",
+    "description": "sitting on the floor in a W-sit with legs folded to both sides, leaning slightly forward with both hands placed on the floor in front of her",
+    "source_id": "P042",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P042_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P042_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P042_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P042_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P042_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P042_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P042_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P042_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P042_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P042_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P042_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P042_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p043",
+    "name": "W-sit, hands behind head",
+    "category": "Side sit / W-sit",
+    "series": "std",
+    "description": "sitting on the floor in a W-sit with legs folded to both sides, both hands clasped behind her head",
+    "source_id": "P043",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P043_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P043_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P043_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P043_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P043_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P043_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p044",
+    "name": "W-sit, hands on floor behind",
+    "category": "Side sit / W-sit",
+    "series": "std",
+    "description": "sitting on the floor in a W-sit with legs folded to both sides, leaning back slightly with both hands placed on the floor behind her",
+    "source_id": "P044",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P044_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P044_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P044_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P044_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P044_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P044_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P044_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P044_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P044_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P044_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P044_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P044_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p045",
+    "name": "Side sit, legs swept right",
+    "category": "Side sit / W-sit",
+    "series": "std",
+    "description": "sitting on the floor with both legs swept together to her right side in a side-saddle sit, torso upright and straight",
+    "source_id": "P045",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P045_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P045_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P045_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P045_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P045_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P045_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P045_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P045_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P045_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P045_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P045_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P045_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P045_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P045_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P045_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p046",
+    "name": "Side sit, hand on cheek",
+    "category": "Side sit / W-sit",
+    "series": "std",
+    "description": "sitting on the floor with both legs swept together to one side, one hand raised with fingers resting gently against her cheek",
+    "source_id": "P046",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P046_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P046_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P046_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P046_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P046_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P046_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P046_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P046_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P046_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P046_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P046_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P046_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P046_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P046_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P046_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p047",
+    "name": "Side sit, one arm stretched up",
+    "category": "Side sit / W-sit",
+    "series": "std",
+    "description": "sitting on the floor with both legs swept together to one side, one arm stretched straight upward",
+    "source_id": "P047",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P047_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P047_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P047_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P047_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P047_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P047_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P047_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P047_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P047_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P047_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P047_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P047_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P047_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P047_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P047_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p048",
+    "name": "W-sit, hand at neck",
+    "category": "Side sit / W-sit",
+    "series": "std",
+    "description": "sitting on the floor in a W-sit with legs folded to both sides, one hand resting at her neck and collarbone",
+    "source_id": "P048",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P048_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P048_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P048_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P048_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P048_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P048_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P048_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P048_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P048_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P048_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P048_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P048_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P048_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P048_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P048_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p049",
+    "name": "Lying on back, arms overhead",
+    "category": "Lying",
+    "series": "std",
+    "description": "lying flat on her back on the floor with both arms extended above her head resting on the floor, legs straight and together",
+    "source_id": "P049",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P049_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P049_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P049_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P049_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P049_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P049_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P049_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P049_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P049_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P049_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P049_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P049_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p050",
+    "name": "Lying on side, cheek on hand",
+    "category": "Lying",
+    "series": "std",
+    "description": "lying on her side on the floor, propped up on her lower elbow with her cheek resting on that hand, legs extended straight together",
+    "source_id": "P050",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P050_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P050_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P050_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P050_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P050_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P050_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P050_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P050_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P050_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P050_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P050_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P050_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p051",
+    "name": "Lying face down, legs kicked up",
+    "category": "Lying",
+    "series": "std",
+    "description": "lying face down on her stomach on the floor, both legs bent upward behind her with feet kicked up in the air, chin resting on her hands",
+    "source_id": "P051",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P051_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P051_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P051_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P051_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P051_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P051_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P051_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P051_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P051_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p053",
+    "name": "Lying on side, waist curved",
+    "category": "Lying",
+    "series": "std",
+    "description": "lying on her side on the floor, her waist curving in an S line, legs extended together",
+    "source_id": "P053",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P053_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P053_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P053_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P053_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P053_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P053_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P053_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P053_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P053_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P053_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P053_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P053_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P053_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P053_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P053_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p054",
+    "name": "Lying on back, both legs straight up",
+    "category": "Lying",
+    "series": "std",
+    "description": "lying flat on her back on the floor with both legs raised straight up toward the ceiling together, arms resting beside her body",
+    "source_id": "P054",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P054_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P054_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P054_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P054_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P054_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P054_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P054_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P054_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P054_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P054_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P054_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P054_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P054_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P054_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P054_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p055",
+    "name": "Lying on side, one arm overhead",
+    "category": "Lying",
+    "series": "std",
+    "description": "lying on her side on the floor with one arm extended above her head resting on the floor, legs extended together",
+    "source_id": "P055",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P055_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P055_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P055_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P055_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P055_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P055_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P055_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P055_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P055_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P055_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P055_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P055_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P055_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P055_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P055_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p056",
+    "name": "Lying face down, head on folded arms",
+    "category": "Lying",
+    "series": "std",
+    "description": "lying face down on her stomach on the floor, her head resting on her folded arms used as a pillow, legs extended straight",
+    "source_id": "P056",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P056_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P056_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P056_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P056_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P056_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P056_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P056_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P056_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P056_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P056_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P056_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P056_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P056_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P056_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P056_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p058",
+    "name": "Squatting, hands on knees",
+    "category": "Squatting",
+    "series": "std",
+    "description": "squatting low with both feet flat on the floor, both hands resting on her knees",
+    "source_id": "P058",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P058_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P058_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P058_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P058_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P058_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P058_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P058_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P058_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P058_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P058_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P058_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P058_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P058_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P058_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P058_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p059",
+    "name": "Squatting, one hand on floor",
+    "category": "Squatting",
+    "series": "std",
+    "description": "squatting low, one hand placed flat on the floor beside her for support, the other hand resting on her knee",
+    "source_id": "P059",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P059_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P059_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P059_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P059_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P059_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P059_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P059_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P059_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P059_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P059_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P059_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P059_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P059_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P059_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P059_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p060",
+    "name": "Squatting, cheek on hand",
+    "category": "Squatting",
+    "series": "std",
+    "description": "squatting low with her elbow resting on her knee and her cheek resting on that hand",
+    "source_id": "P060",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P060_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P060_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P060_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P060_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P060_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P060_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P060_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P060_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P060_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P060_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P060_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P060_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P060_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P060_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P060_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p061",
+    "name": "Squatting, hand in hair",
+    "category": "Squatting",
+    "series": "std",
+    "description": "squatting low, one hand raised touching her hair, the other hand resting on her knee",
+    "source_id": "P061",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P061_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P061_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P061_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P061_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P061_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P061_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P061_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P061_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P061_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P061_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P061_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P061_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p062",
+    "name": "Deep squat on tiptoe, both hands on floor",
+    "category": "Squatting",
+    "series": "std",
+    "description": "in a deep squat up on the balls of her feet, both hands placed flat on the floor in front of her",
+    "source_id": "P062",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P062_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P062_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P062_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P062_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P062_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P062_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P062_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P062_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P062_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P062_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P062_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P062_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p063",
+    "name": "Squatting, looking back",
+    "category": "Squatting",
+    "series": "std",
+    "description": "squatting low, her upper body turned to look back over her shoulder",
+    "source_id": "P063",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P063_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P063_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P063_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P063_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P063_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P063_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P063_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P063_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P063_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P063_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P063_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P063_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p064",
+    "name": "Bent forward, hands on knees",
+    "category": "Leaning forward",
+    "series": "std",
+    "description": "standing bent forward at the waist, both hands resting on her knees, back nearly horizontal",
+    "source_id": "P064",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P064_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P064_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P064_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P064_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P064_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P064_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P064_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P064_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P064_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P064_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P064_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P064_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P064_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P064_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P064_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p065",
+    "name": "Bent forward deeply, hands touching shins",
+    "category": "Leaning forward",
+    "series": "std",
+    "description": "standing bent forward deeply at the waist, both hands reaching down touching her shins",
+    "source_id": "P065",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P065_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P065_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P065_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P065_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P065_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P065_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P065_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P065_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P065_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P065_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P065_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P065_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P065_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P065_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P065_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p066",
+    "name": "Bent forward, one hand on hip, looking up",
+    "category": "Leaning forward",
+    "series": "std",
+    "description": "standing bent forward at the waist with one hand on her hip, her face turned looking upward",
+    "source_id": "P066",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P066_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P066_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P066_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P066_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P066_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P066_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P066_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P066_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P066_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P066_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P066_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P066_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P066_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P066_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P066_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p067",
+    "name": "Bent forward, hands on thighs, hips back",
+    "category": "Leaning forward",
+    "series": "std",
+    "description": "standing bent forward at the waist with both hands resting on her thighs, her hips pushed back",
+    "source_id": "P067",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P067_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P067_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P067_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P067_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P067_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P067_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P067_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P067_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P067_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P067_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P067_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P067_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P067_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P067_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P067_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p068",
+    "name": "Bent forward, arms hanging limp",
+    "category": "Leaning forward",
+    "series": "std",
+    "description": "standing bent forward at the waist, both arms hanging down limp and relaxed toward the floor",
+    "source_id": "P068",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P068_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P068_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P068_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P068_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P068_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P068_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P068_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P068_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P068_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P068_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P068_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P068_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p069",
+    "name": "Bent forward, one leg lifted behind",
+    "category": "Leaning forward",
+    "series": "std",
+    "description": "standing bent forward at the waist, balancing on one leg with the other leg lifted behind her",
+    "source_id": "P069",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P069_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P069_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P069_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P069_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P069_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P069_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P069_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P069_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P069_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P069_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P069_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P069_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P069_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P069_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P069_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p070",
+    "name": "Standing, arched backward",
+    "category": "Arching back",
+    "series": "std",
+    "description": "standing with her upper body arched strongly backward, head tilted back",
+    "source_id": "P070",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P070_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P070_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P070_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P070_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P070_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P070_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p072",
+    "name": "Arched back, both arms raised",
+    "category": "Arching back",
+    "series": "std",
+    "description": "standing with both arms raised up while arching her whole body backward, head tilted back",
+    "source_id": "P072",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P072_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P072_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P072_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P072_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P072_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P072_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p073",
+    "name": "Standing twist, arms spread wide",
+    "category": "Twist",
+    "series": "std",
+    "description": "standing with her upper body twisted to the side, both arms spread wide open",
+    "source_id": "P073",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P073_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P073_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P073_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P073_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P073_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P073_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P073_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P073_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P073_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p074",
+    "name": "Kneeling twist, looking back",
+    "category": "Twist",
+    "series": "std",
+    "description": "kneeling on both knees with her upper body twisted, looking back over her shoulder",
+    "source_id": "P074",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P074_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P074_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P074_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P074_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P074_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P074_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P074_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P074_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P074_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P074_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P074_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P074_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.p075",
+    "name": "Sitting, upper body twisted",
+    "category": "Twist",
+    "series": "std",
+    "description": "sitting on the floor with legs extended forward, her upper body twisted to the side, one hand placed on the floor behind her for support",
+    "source_id": "P075",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/std_P075_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P075_front.webp",
+        "repository_path": "registries/pose/assets/line/std_P075_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/std_P075_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P075_diag.webp",
+        "repository_path": "registries/pose/assets/line/std_P075_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/std_P075_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P075_side.webp",
+        "repository_path": "registries/pose/assets/line/std_P075_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/std_P075_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P075_above.webp",
+        "repository_path": "registries/pose/assets/line/std_P075_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/std_P075_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/std_P075_below.webp",
+        "repository_path": "registries/pose/assets/line/std_P075_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u001",
+    "name": "Both hands heart at chest",
+    "category": "Cute",
+    "series": "upper",
+    "description": "both hands forming a heart shape in front of her chest",
+    "source_id": "U001",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U001_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U001_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U001_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U001_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U001_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U001_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U001_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U001_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U001_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U001_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U001_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U001_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U001_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U001_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U001_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u002",
+    "name": "Overhead arms heart",
+    "category": "Cute",
+    "series": "upper",
+    "description": "both arms raised above her head, hands joined forming a large heart shape overhead",
+    "source_id": "U002",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U002_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U002_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U002_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U002_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U002_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U002_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U002_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U002_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U002_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U002_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U002_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U002_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u003",
+    "name": "Finger heart by cheek",
+    "category": "Cute",
+    "series": "upper",
+    "description": "one hand beside her cheek making a small finger heart with thumb and index finger crossed",
+    "source_id": "U003",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U003_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U003_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U003_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U003_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U003_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U003_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U003_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U003_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U003_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U003_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U003_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U003_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U003_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U003_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U003_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u004",
+    "name": "Double peace under chin",
+    "category": "Cute",
+    "series": "upper",
+    "description": "both hands raised beside her face making peace signs under her chin",
+    "source_id": "U004",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U004_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U004_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U004_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U004_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U004_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U004_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U004_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U004_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U004_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U004_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U004_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U004_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U004_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U004_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U004_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u005",
+    "name": "Peace sign, back of hand",
+    "category": "Cute",
+    "series": "upper",
+    "description": "one hand raised beside her face making a peace sign with the back of the hand facing forward",
+    "source_id": "U005",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U005_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U005_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U005_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U005_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U005_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U005_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U005_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U005_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U005_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U005_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U005_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U005_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U005_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U005_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U005_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u006",
+    "name": "Fist against cheek",
+    "category": "Cute",
+    "series": "upper",
+    "description": "one fist held against her cheek, head tilted to one side",
+    "source_id": "U006",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U006_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U006_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U006_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U006_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U006_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U006_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U006_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U006_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U006_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U006_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U006_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U006_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U006_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U006_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U006_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u007",
+    "name": "Rabbit ears pose",
+    "category": "Cute",
+    "series": "upper",
+    "description": "both hands raised beside her head with two fingers extended up like rabbit ears",
+    "source_id": "U007",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U007_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U007_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U007_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U007_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U007_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U007_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U007_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U007_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U007_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u008",
+    "name": "Cat paw hands",
+    "category": "Cute",
+    "series": "upper",
+    "description": "both hands raised beside her face with fingers curled down like cat paws",
+    "source_id": "U008",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U008_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U008_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U008_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U008_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U008_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U008_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U008_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U008_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U008_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U008_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U008_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U008_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u009",
+    "name": "Claw hands pose",
+    "category": "Cute",
+    "series": "upper",
+    "description": "both hands raised beside her head with fingers spread wide like claws",
+    "source_id": "U009",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U009_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U009_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U009_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U009_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U009_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U009_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U009_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U009_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U009_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U009_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U009_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U009_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u010",
+    "name": "Finger to lips (shh)",
+    "category": "Cute",
+    "series": "upper",
+    "description": "one index finger raised vertically in front of her chin, the other arm relaxed at her side",
+    "source_id": "U010",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U010_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U010_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U010_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U010_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U010_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U010_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U010_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U010_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U010_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U010_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U010_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U010_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U010_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U010_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U010_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u011",
+    "name": "Head tilt, hand at head",
+    "category": "Cute",
+    "series": "upper",
+    "description": "head tilted to one side, one hand touching the side of her head",
+    "source_id": "U011",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U011_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U011_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U011_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U011_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U011_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U011_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U011_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U011_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U011_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U011_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U011_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U011_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U011_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U011_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U011_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u012",
+    "name": "Blowing a kiss",
+    "category": "Cute",
+    "series": "upper",
+    "description": "one hand stretched toward the viewer with the palm facing up, the other hand relaxed",
+    "source_id": "U012",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U012_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U012_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U012_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U012_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U012_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U012_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U012_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U012_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U012_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U012_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U012_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U012_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U012_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U012_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U012_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u013",
+    "name": "Chin on palms (flower)",
+    "category": "Cute",
+    "series": "upper",
+    "description": "chin resting on both open palms, elbows bent, hands cupping her face from below like a flower",
+    "source_id": "U013",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U013_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U013_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U013_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U013_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U013_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U013_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U013_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U013_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U013_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U013_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U013_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U013_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U013_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U013_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U013_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u014",
+    "name": "Finger poking cheek",
+    "category": "Cute",
+    "series": "upper",
+    "description": "one index finger poking her own cheek, head tilted to one side",
+    "source_id": "U014",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U014_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U014_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U014_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U014_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U014_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U014_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U014_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U014_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U014_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U014_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U014_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U014_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u015",
+    "name": "Hands over mouth",
+    "category": "Cute",
+    "series": "upper",
+    "description": "both hands held up together in front of the lower half of her face",
+    "source_id": "U015",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U015_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U015_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U015_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U015_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U015_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U015_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U015_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U015_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U015_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U015_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U015_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U015_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U015_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U015_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U015_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u016",
+    "name": "Palms together pleading",
+    "category": "Cute",
+    "series": "upper",
+    "description": "both palms pressed together in front of her chest in a pleading gesture, head tilted",
+    "source_id": "U016",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U016_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U016_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U016_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U016_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U016_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U016_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U016_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U016_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U016_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U016_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U016_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U016_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U016_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U016_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U016_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u017",
+    "name": "Self-hug, shy",
+    "category": "Cute",
+    "series": "upper",
+    "description": "both arms wrapped around her own shoulders in a self-hug, head lowered slightly",
+    "source_id": "U017",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U017_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U017_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U017_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U017_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U017_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U017_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U017_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U017_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U017_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U017_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U017_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U017_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U017_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U017_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U017_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u018",
+    "name": "Finger frame",
+    "category": "Cute",
+    "series": "upper",
+    "description": "both hands raised in front of her face forming a rectangular frame with her fingers",
+    "source_id": "U018",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U018_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U018_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U018_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U018_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U018_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U018_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U018_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U018_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U018_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U018_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U018_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U018_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U018_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U018_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U018_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u019",
+    "name": "Hand at ear (hair tuck)",
+    "category": "Cute",
+    "series": "upper",
+    "description": "one hand raised to the side of her head at ear height, the other arm relaxed",
+    "source_id": "U019",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U019_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U019_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U019_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U019_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U019_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U019_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U019_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U019_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U019_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U019_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U019_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U019_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U019_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U019_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U019_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u020",
+    "name": "Hands cupping cheeks",
+    "category": "Cute",
+    "series": "upper",
+    "description": "both hands cupping her cheeks from both sides",
+    "source_id": "U020",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U020_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U020_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U020_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U020_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U020_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U020_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U020_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U020_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U020_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U020_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U020_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U020_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U020_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U020_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U020_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u021",
+    "name": "Salute",
+    "category": "Cute",
+    "series": "upper",
+    "description": "one hand raised flat to her forehead in a salute, the other arm at her side",
+    "source_id": "U021",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U021_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U021_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U021_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U021_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U021_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U021_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U021_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U021_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U021_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U021_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U021_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U021_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u022",
+    "name": "Pointing at camera",
+    "category": "Cute",
+    "series": "upper",
+    "description": "one arm extended forward pointing straight at the viewer with her index finger",
+    "source_id": "U022",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U022_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U022_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U022_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U022_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U022_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U022_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U022_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U022_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U022_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U022_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U022_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U022_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U022_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U022_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U022_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u023",
+    "name": "Hand at face, arm out",
+    "category": "Cute",
+    "series": "upper",
+    "description": "one hand raised in front of her face, the other arm stretched out to the side",
+    "source_id": "U023",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U023_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U023_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U023_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U023_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U023_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U023_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U023_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U023_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U023_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U023_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U023_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U023_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U023_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U023_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U023_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u024",
+    "name": "Half-heart + hand on chest",
+    "category": "Cute",
+    "series": "upper",
+    "description": "one hand making a half-heart shape beside her cheek, the other hand placed flat on her chest",
+    "source_id": "U024",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U024_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U024_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U024_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U024_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U024_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U024_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "side",
+        "source_path": "images/line/w900/upper_U024_side.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U024_side.webp",
+        "repository_path": "registries/pose/assets/line/upper_U024_side.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U024_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U024_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U024_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  },
+  {
+    "id": "pose.shisei.u025",
+    "name": "Peeking through fingers",
+    "category": "Cute",
+    "series": "upper",
+    "description": "both hands held up in front of her face with fingers spread, peeking through the gaps",
+    "source_id": "U025",
+    "source_catalog_blob": "09bd8adbbefad0d2c1f83e5ade1e716a3b62a4d1",
+    "origin": "synthetic mannequin illustration",
+    "license": "CC0-1.0",
+    "views": [
+      {
+        "angle": "front",
+        "source_path": "images/line/w900/upper_U025_front.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U025_front.webp",
+        "repository_path": "registries/pose/assets/line/upper_U025_front.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "diag",
+        "source_path": "images/line/w900/upper_U025_diag.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U025_diag.webp",
+        "repository_path": "registries/pose/assets/line/upper_U025_diag.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "above",
+        "source_path": "images/line/w900/upper_U025_above.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U025_above.webp",
+        "repository_path": "registries/pose/assets/line/upper_U025_above.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      },
+      {
+        "angle": "below",
+        "source_path": "images/line/w900/upper_U025_below.webp",
+        "source_url": "https://github.com/wquguru/shisei/blob/main/images/line/w900/upper_U025_below.webp",
+        "repository_path": "registries/pose/assets/line/upper_U025_below.webp",
+        "availability": "upstream_reference_not_yet_vendored"
+      }
+    ]
+  }
+]
