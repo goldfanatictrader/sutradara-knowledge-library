@@ -10,7 +10,7 @@ A video agent should not rely on ambiguous words such as “cinematic”, a came
 
 ## Public release scope
 
-This public repository initially contains documentation, operating contracts, schemas and rights-cleared components only. Inventory counts below describe the full local snapshot, not necessarily files published here. Third-party data snapshots and media are withheld pending redistribution review. The full local bundle remains with the owner. Quick-start commands referencing withheld components require the local bundle.
+This public repository contains documentation, operating contracts, a reference schema, and two licensed upstream camera catalogs. See [camera upstream sources](registries/camera/upstream/README.md): OpenMVG (3,639 rows, MIT) and CrateCamDB (341 entries including non-camera entities, CC BY 4.0). These upstream files are not the normalized camera registry. Inventory counts below describe the full local snapshot, not the files published here. The original normalized databases, scripts and legacy snapshots are not yet published; mixed-source data requires redistribution review. No reference media are published. Quick-start commands referencing withheld components require the local bundle.
 
 ## Current inventory (full local snapshot)
 
